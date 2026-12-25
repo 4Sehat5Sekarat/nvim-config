@@ -33,6 +33,11 @@ end
 return {
   "snacks.nvim",
   opts = {
+    bigfile = {
+      enabled = true,
+      scroll = false,
+      dashboard = false,
+    },
     dashboard = {
       width = 35,
       row = nil,

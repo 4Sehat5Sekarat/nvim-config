@@ -6,4 +6,5 @@ debug
 foo.*
 *.log
 data
-lua/custom/lua/*.lua
+lazy-lock.json
+lua/custom/ignore/lua/*.lua

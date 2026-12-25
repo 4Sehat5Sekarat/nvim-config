@@ -59,6 +59,20 @@ vim.api.nvim_create_autocmd("BufReadPost", {
   end,
 })
 
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "bigfile",
+  callback = function(args)
+    vim.b[args.buf].minihipatterns_disable = true
+    vim.b[args.buf].miniindentscope_disable = true
+    vim.opt_local.number = false
+    vim.opt_local.relativenumber = false
+    vim.opt_local.wrap = true
+    vim.opt_local.linebreak = true
+    vim.opt.signcolumn = "no"
+    print("Hello")
+  end,
+})
+
 vim.api.nvim_set_hl(0, "SnacksInputTitle", { italic = false })
 vim.api.nvim_set_hl(0, "SnacksInputBorder", { italic = false })
 vim.api.nvim_set_hl(0, "SnacksInput", { italic = false })

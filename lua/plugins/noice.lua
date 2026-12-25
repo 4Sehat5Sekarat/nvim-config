@@ -9,7 +9,7 @@ return {
           col = "50%",
         },
         size = {
-          width = 40,
+          width = 30,
           height = "auto",
         },
       },
@@ -20,7 +20,7 @@ return {
           col = "50%",
         },
         size = {
-          width = 40,
+          width = 30,
           height = 5,
         },
         border = {
@@ -38,7 +38,7 @@ return {
           col = "50%",
         },
         size = {
-          width = 40,
+          width = 30,
           height = 5,
         },
         border = {

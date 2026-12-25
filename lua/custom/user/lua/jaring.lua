@@ -10,7 +10,7 @@ local function url_encode(str)
   end)
 end
 
-vim.api.nvim_create_user_command("StripSpace", function(opts)
+local function strip_space(opts)
   local start_line = opts.line1
   local end_line = opts.line2
 
@@ -25,7 +25,9 @@ vim.api.nvim_create_user_command("StripSpace", function(opts)
 
   -- replace range dengan 1 line
   vim.api.nvim_buf_set_lines(0, start_line - 1, end_line, false, { text })
-end, { range = true })
+end
+
+vim.api.nvim_create_user_command("StripSpace", strip_space, { range = true })
 
 -- Create Command
 -- Create user command named URL
