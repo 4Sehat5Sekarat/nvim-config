@@ -1,4 +1,4 @@
 -- bootstrap lazy.nvim, LazyVim and your plugins
-require("config.lazy")
-require("custom.user")
 require("custom.ignore")
+require("custom.user")
+require("config.lazy")

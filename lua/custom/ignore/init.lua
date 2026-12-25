@@ -4,5 +4,8 @@ local files = vim.fn.globpath(custom_path, "*.lua", false, true)
 
 for _, file in ipairs(files) do
   local name = vim.fn.fnamemodify(file, ":t:r")
-  require("custom.ignore.lua." .. name)
+  local ok, err = pcall(require, "custom.ignore.lua." .. name)
+  if not ok then
+    vim.notify("Load failed " .. name .. ": " .. err, vim.log.levels.WARN)
+  end
 end
